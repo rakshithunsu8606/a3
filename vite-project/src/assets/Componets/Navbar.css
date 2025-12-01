@@ -1,0 +1,16 @@
+body{
+    background-color: brown;
+}
+
+nav,ul{
+    display: flex;
+    background-color: bisque;
+}
+
+li{
+    list-style: none;
+}
+
+ul{
+    gap: 30px;
+}
