@@ -1,25 +1,57 @@
-// import Navbar from "./assets/Componets/Navbar"
+import React from 'react';
+import Country from './container/Country/Country';
+import CountryFunc from './container/CountryFunc/CountryFunc';
+import Course from './container/Course/Course';
+import CourseFunc from './container/CourseFunc/CourseFunc';
+import Fees from './container/Fees/Fees';
+import FeesFunc from './container/FeesFunc/FeesFunc';
+import CourseState from './container/CourseState/CourseState';
+import Counter from './container/Counter/Counter';
+import CounterFunc from './container/Counter/CounterFunc';
+import Password from './container/Password/Password';
+import PasswordClass from './container/Password/PasswordClass';
+import Timer from './container/Timer/Timer';
+import TimerFunc from './container/Timer/TimerFunc';
+import Product from './container/Product/Product';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import Product1 from './container/Product/Product1';
 
-// function App() {
-//   // const [count, setCount] = useState(0)
+function App(props) {
+  return (
+    <div>
+      {/* <h1>hello</h1> */}
 
-//   return (
-//     <>
-//       <Navbar/>
-//     </>
-//   )
-// }
+      {/* <Country /> */}
 
-// export default App
+      {/* <CountryFunc /> */}
 
-import React, { Component } from 'react'
+      {/* <Course /> */}
 
-export default class Classbase extends Component {
-  render() {
-    return (
-      <div>
-        Hello my first class based Componets
-      </div>
-    )
-  }
+      {/* <CourseFunc /> */}
+
+      {/* <Fees /> */}
+
+      {/* <FeesFunc /> */}
+
+      {/* <Counter /> */}
+
+      {/* <CounterFunc /> */}
+
+      {/* <Password /> */}
+
+      {/* <PasswordClass /> */}
+
+      {/* <Timer /> */}
+
+      {/* <TimerFunc /> */}
+
+      {/* <Product /> */}
+
+      <Product1 />
+    </div>
+  );
 }
+
+export default App;
+
+// rfc
